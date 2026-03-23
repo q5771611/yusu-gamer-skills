@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="white" />
+  <text x="600.0" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="black">Assassin's Creed Style - Infiltration Mission</text>
+  <text x="1000" y="80" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="black">Node Types:</text>
+  <circle cx="1010" cy="100" r="8" fill="none" stroke="black" stroke-width="1" />
+  <text x="1025" y="105" font-family="Arial, sans-serif" font-size="11" fill="black">Start/End</text>
+  <rect x="1002" y="117" width="16" height="16" fill="none" stroke="black" stroke-width="1" />
+  <text x="1025" y="130" font-family="Arial, sans-serif" font-size="11" fill="black">Combat</text>
+  <circle cx="1010" cy="150" r="8" fill="none" stroke="black" stroke-width="1" />
+  <text x="1025" y="155" font-family="Arial, sans-serif" font-size="11" fill="black">Stealth</text>
+  <rect x="1002" y="167" width="16" height="16" fill="#e0e0e0" stroke="black" stroke-width="1" />
+  <text x="1025" y="180" font-family="Arial, sans-serif" font-size="11" fill="black">Objective</text>
+  <text x="1000" y="205" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="black" />
+  <text x="1000" y="230" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="black">Connection Types:</text>
+  <line x1="1000" y1="250" x2="1020" y2="250" stroke="black" stroke-width="2" />
+  <text x="1025" y="255" font-family="Arial, sans-serif" font-size="11" fill="black">Main Path</text>
+  <line x1="1000" y1="275" x2="1020" y2="275" stroke="black" stroke-width="2" stroke-dasharray="10,5" />
+  <text x="1025" y="280" font-family="Arial, sans-serif" font-size="11" fill="black">Alternate</text>
+  <line x1="1000" y1="300" x2="1020" y2="300" stroke="black" stroke-width="2" stroke-dasharray="2,3" />
+  <text x="1025" y="305" font-family="Arial, sans-serif" font-size="11" fill="black">Hidden</text>
+  <line x1="1000" y1="325" x2="1020" y2="325" stroke="black" stroke-width="2" stroke-dasharray="15,5,5,5" />
+  <text x="1025" y="330" font-family="Arial, sans-serif" font-size="11" fill="black">Escape</text>
+  <defs>
+    <marker id="arrow-main" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+    <marker id="arrow-main" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+    <marker id="arrow-alternate" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+    <marker id="arrow-hidden" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+    <marker id="arrow-alternate" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+    <marker id="arrow-escape" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+    <marker id="arrow-alternate" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="black" />
+    </marker>
+  </defs>
+  <line x1="200" y1="300" x2="400" y2="300" stroke="black" stroke-width="3" marker-end="url(#arrow-main)" />
+  <line x1="400" y1="300" x2="650" y2="300" stroke="black" stroke-width="3" marker-end="url(#arrow-main)" />
+  <line x1="400" y1="300" x2="400" y2="500" stroke="black" stroke-width="2" marker-end="url(#arrow-alternate)" stroke-dasharray="10,5" />
+  <line x1="400" y1="500" x2="650" y2="300" stroke="black" stroke-width="1.5" marker-end="url(#arrow-hidden)" stroke-dasharray="2,3" />
+  <line x1="650" y1="300" x2="650" y2="150" stroke="black" stroke-width="2" marker-end="url(#arrow-alternate)" stroke-dasharray="10,5" />
+  <line x1="650" y1="300" x2="850" y2="300" stroke="black" stroke-width="2" marker-end="url(#arrow-escape)" stroke-dasharray="15,5,5,5" />
+  <line x1="650" y1="150" x2="850" y2="300" stroke="black" stroke-width="2" marker-end="url(#arrow-alternate)" stroke-dasharray="10,5" />
+  <g class="node node-start">
+    <circle cx="200" cy="300" r="30.0" fill="none" stroke="black" stroke-width="3" />
+    <text x="200" y="291.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">Rooftop Entry</text>
+    <text x="200" y="309.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">(Start)</text>
+  </g>
+  <g class="node node-combat">
+    <rect x="346.0" y="264.0" width="108.0" height="72.0" fill="none" stroke="black" stroke-width="2" />
+    <text x="400" y="291.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">Courtyard</text>
+    <text x="400" y="309.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">(3 Guards)</text>
+  </g>
+  <g class="node node-stealth">
+    <circle cx="400" cy="500" r="36.0" fill="none" stroke="black" stroke-width="1.5" />
+    <text x="400" y="491.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">Garden</text>
+    <text x="400" y="509.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">(Stealth)</text>
+  </g>
+  <g class="node node-objective">
+    <rect x="603.2" y="268.8" width="93.6" height="62.400000000000006" fill="#e0e0e0" stroke="black" stroke-width="3" />
+    <text x="650" y="291.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">Main Building</text>
+    <text x="650" y="309.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">(Objective)</text>
+  </g>
+  <g class="node node-combat">
+    <rect x="621.2" y="130.8" width="57.599999999999994" height="38.400000000000006" fill="none" stroke="black" stroke-width="2" />
+    <text x="650" y="141.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">Guard Tower</text>
+    <text x="650" y="159.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">(Optional)</text>
+  </g>
+  <g class="node node-end">
+    <circle cx="850" cy="300" r="30.0" fill="none" stroke="black" stroke-width="3" />
+    <text x="850" y="291.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">River Escape</text>
+    <text x="850" y="309.0" text-anchor="middle" dominant-baseline="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="black">(End)</text>
+  </g>
+</svg>
